@@ -1,6 +1,8 @@
-## Categories
+Our devices are divided into three classes, depending on the degree of presence of proprietary software.
 
-Our devices are divided into three classes, depending on the degree of presence of proprietary software. If you don't want any proprietary blobs, choose Class A. If you are OK with a few here and there, choose Class B. If you just want to 
+* If you don't want any proprietary blobs, choose Class A.
+* If you are OK with a few here and there, choose Class B.
+* Certain unique devices (such as Android smartphones) are deeply intertwined with proprietary software, but are still useful for portable Linux, and are labeled Class C.
 
 ### Class A: FLOSS
 
