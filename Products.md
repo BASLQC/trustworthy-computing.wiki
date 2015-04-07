@@ -22,15 +22,16 @@ Needless to say, we do the hard work of producing a FrankenPad for you. If you r
 
 ## ThinkPad X60
 
-The **ThinkPad X60** is a low-cost, entry-level, but durable Libreboot device. It's great for those who just want to their feet wet, or want to plug in a VGA monitor and USB keyboard. Sure, it's not the best or most powerful computer around. But it's a computer you can trust.
+The **ThinkPad X60** and X60 Tablet is a low-cost, entry-level, but durable Libreboot device. It's great for those who just want to their feet wet, or want to plug in a VGA monitor and USB keyboard. Sure, it's not the best or most powerful computer around. But it's a computer you can trust.
 
+* (Tablet Edition) **Wacom Pressure Sensitive Pen** - Artists and avid note takers will love the pressure-sensitive Wacom pen of the X60 Tablet. Combined with Xournal, Krita, or GIMP, it perfectly simulates all the idiosyncracies of a real pencil, pen, or paintbrush.
 * **3M Carbon Vinyl** - The lid is covered with a luxurious Carbon Vinyl cover. It's aesthetically pleasing, and offers anti-scratch protection. Never touch rotting rubberized finish, or feast your eyes on ugly scratches ever again. 
 * **Libreboot BIOS** - Thanks to the Libreboot BIOS, absolutely no part of the Flexview ThinkPad T60 uses proprietary software. It also has full support for FSF-approved Linux, which can be particularly difficult to install on typical computers.
 * **FLOSS Wifi Card** - We replace the proprietary Intel Wifi card with an Atheros card, allowing it to work with FSF-approved Linux.
 
 ### Limitations
 
-The Think
+The ThinkPad X60 Series has a few
 
 * **1024x768 XGA TN LCD** - It's not the greatest, most spacious, or brightest screen around. But it suffices.
 * **32-bit Core Duo CPU** - The CPU is soldered on, so we couldn't replace it with a 64-bit Core 2 Duo. But it's decent for typical tasks, and most Linux distros will support i386 for quite a while.
